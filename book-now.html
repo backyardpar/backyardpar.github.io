@@ -1,378 +1,155 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8"/>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Book Now — Backyard Par</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com" rel="preconnect"/>
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
-    <link href="/favicon.ico" rel="icon">
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        a { transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter; transition-duration: 200ms; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-        /* Added focus styles for form inputs */
-        input:focus, textarea:focus, select:focus {
-            outline: 2px solid #16a34a; /* Tailwind green-600 */
-            outline-offset: 2px;
-        }
-    </style>
-    </link><meta content="index,follow" name="robots"/><meta content="#10B981" name="theme-color"/><meta content="Book Now — Backyard Par" property="og:title"/><meta content="Backyard Par mobile golf simulator rentals." property="og:description"/><meta content="website" property="og:type"/><meta content="https://placehold.co/1200x630/10B981/FFFFFF?text=Backyard+Par" property="og:image"/><meta content="summary_large_image" name="twitter:card"/><meta content="Book Now — Backyard Par" name="twitter:title"/><meta content="Backyard Par mobile golf simulator rentals." name="twitter:description"/><meta content="https://placehold.co/1200x630/10B981/FFFFFF?text=Backyard+Par" name="twitter:image"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2310B981'/%3E%3Ctext x='50%25' y='50%25' font-family='Arial, sans-serif' font-size='28' fill='white' text-anchor='middle' dominant-baseline='central'%3EBP%3C/text%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Book Now — Backyard Par"}</script></head>
-<body class="bg-gray-50 text-gray-900">
-<!-- Header -->
-<header class="bg-white shadow sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
-        <a href="/index.html"><img src="./Final%20Draft%20Logo.png" alt="Backyard Par Logo" class="h-16 w-auto"></a>
-        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
-            <a class="hover:text-green-700 transition" href="/index.html">Home</a>
-            <a class="hover:text-green-700 transition" href="/how-it-works.html">How it Works</a>
-            <a class="hover:text-green-700 transition" href="/gallery.html">Gallery</a>
-            <a class="hover:text-green-700 transition" href="/about.html">About</a>
-            <a class="text-white bg-green-700 hover:bg-green-800 transition px-4 py-2 rounded-md" href="/book-now.html">Book Now</a>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Now — Backyard Par</title>
+  <meta name="description" content="Review package prices and cancellation terms and request a mobile golf simulator for your event.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#106134">
+  <meta property="og:title" content="Book Now — Backyard Par">
+  <meta property="og:description" content="Review package prices and cancellation terms and request a mobile golf simulator for your event.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://backyardpar.com/IMG_1884.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Book Now — Backyard Par">
+  <meta name="twitter:description" content="Review package prices and cancellation terms and request a mobile golf simulator for your event.">
+  <meta name="twitter:image" content="https://backyardpar.com/IMG_1884.png">
+  <link rel="icon" href="./Final%20Draft%20Logo.png">
+  <link href="./site.css" rel="stylesheet">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Book Now — Backyard Par"}</script>
+  <script src="./site.js" defer></script>
+  <script src="./request.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div class="bar">
+      <a href="./index.html" class="brand"><img src="./Final%20Draft%20Logo.png" alt="Backyard Par home"></a>
+      <nav class="wide" aria-label="Main">
+        <a href="./index.html">Home</a>
+        <a href="./how-it-works.html">How it Works</a>
+        <a href="./gallery.html">Gallery</a>
+        <a href="./about.html">About</a>
+        <a href="./book-now.html" aria-current="page" class="book">Book Now</a>
+      </nav>
+      <details id="mobileNav">
+        <summary>Menu</summary>
+        <nav aria-label="Main">
+        <a href="./index.html">Home</a>
+        <a href="./how-it-works.html">How it Works</a>
+        <a href="./gallery.html">Gallery</a>
+        <a href="./about.html">About</a>
+        <a href="./book-now.html" aria-current="page" class="book">Book Now</a>
         </nav>
-        <!-- Mobile menu button -->
-        <button aria-label="Open Menu" class="md:hidden inline-flex items-center justify-center rounded-md p-2 text-gray-700 hover:bg-gray-100 transition" onclick="document.getElementById('mobileNav').classList.toggle('hidden')">
-            <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path clip-rule="evenodd" d="M3 6.75A.75.75 0 013.75 6h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 6.75zM3 12a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75A.75.75 0 013 12zM3 17.25a.75.75 0 01.75-.75h16.5a.75.75 0 010 1.5H3.75a.75.75 0 01-.75-.75z" fill-rule="evenodd"></path>
-            </svg>
-        </button>
+      </details>
     </div>
-    <!-- Mobile navigation menu -->
-    <div class="md:hidden hidden border-t bg-white" id="mobileNav">
-        <nav class="px-4 py-3 flex flex-col gap-3">
-            <a class="hover:text-green-700 transition" href="/index.html">Home</a>
-            <a class="hover:text-green-700 transition" href="/how-it-works.html">How it Works</a>
-            <a class="hover:text-green-700 transition" href="/gallery.html">Gallery</a>
-            <a class="hover:text-green-700 transition" href="/about.html">About</a>
-            <a class="text-white bg-green-700 hover:bg-green-800 transition px-4 py-2 rounded-md w-max" href="/book-now.html">Book Now</a>
-        </nav>
-    </div>
-</header>
-<!-- Hero -->
-<section class="bg-green-700 bg-cover bg-center">
-    <div class="bg-black/55">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-            <h1 class="text-4xl sm:text-5xl font-extrabold text-white">Lock In Your Event</h1>
-            <p class="text-white/90 mt-3 max-w-2xl">We bring the mobile golf simulator to you—perfect for parties, corporate events, and more.</p>
-        </div>
-    </div>
+  </header>
+  <main id="main" tabindex="-1">
+<section class="banner"><div class="wrap"><h1>Request your event</h1><p>We bring the mobile golf simulator to parties, corporate events and more.</p></div></section>
+
+<section class="wrap py-14">
+  <h2>Packages and pricing</h2>
+  <p class="lead">Prices include delivery, setup and a technician in our primary service area of Los Angeles, Orange County, the Inland Empire and Ventura. For other locations, request a quote including travel before booking. Government taxes may apply.</p>
+  <div class="packages"><article class="package">
+  <h3>Birdie</h3>
+  <p>4 hours minimum</p>
+  <p class="price"><strong>$225</strong> per hour</p>
+  <p><b>$900 minimum</b> for 4 hours</p>
+  <ul><li>Inflatable simulator enclosure</li><li>Pro-grade launch monitor</li><li>On-site technician</li><li>Right- and left-handed clubs available</li></ul>
+  <a class="book choice" data-tier="Birdie (4+ Hours)" href="#request">Choose Birdie</a>
+</article>
+<article class="package">
+  <h3>Eagle</h3>
+  <p>6 to 8 hours</p>
+  <p class="price"><strong>$200</strong> per hour</p>
+  <p><b>$1,200 minimum</b> for 6 hours</p>
+  <ul><li>Everything in Birdie</li><li>TV display for spectators</li></ul>
+  <a class="book choice" data-tier="Eagle (6-8 Hours)" href="#request">Choose Eagle</a>
+</article>
+<article class="package">
+  <h3>Ace</h3>
+  <p>10 hours or more</p>
+  <p class="price"><strong>$190</strong> per hour</p>
+  <p><b>$1,900 minimum</b> for 10 hours</p>
+  <ul><li>Everything in Eagle</li><li>Custom balloon arch for your event</li></ul>
+  <a class="book choice" data-tier="Ace (10+ Hours)" href="#request">Choose Ace</a>
+</article>
+</div>
 </section>
-<!-- Pricing Tiers Section -->
-<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-    <div class="text-center">
-        <h2 class="text-4xl font-extrabold text-gray-900">Simple, Transparent Pricing</h2>
-        <p class="text-gray-600 mt-2">All packages include delivery, setup, and an on-site tech.</p>
-    </div>
-    <div class="mt-10 grid md:grid-cols-3 gap-6">
-        <!-- Birdie (4+ Hours) -->
-        <a class="pricing-card block p-8 bg-white rounded-xl shadow-lg border border-gray-200 hover:ring-2 hover:ring-green-500 transition-all duration-300" data-tier="Birdie (4+ Hours)" href="#request" id="tier-4hr-plus">
-            <div class="flex flex-col items-start h-full">
-                <div class="bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Most Affordable</div>
-                <h3 class="mt-4 text-2xl font-bold">Birdie</h3>
-                <p class="mt-1 text-gray-500 text-sm">Book a minimum of 4 hours</p>
-                <div class="mt-4 flex items-baseline">
-                    <span class="text-4xl font-extrabold text-green-700">$225</span>
-                    <span class="ml-2 text-lg font-medium text-gray-500">/hr</span>
-                </div>
-                <ul class="mt-6 space-y-3 text-left w-full">
-                    <li class="flex items-start">
-                        <svg class="flex-shrink-0 w-5 h-5 text-green-600 mt-0.5" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
-                        <span class="ml-3 text-gray-700">Inflatable simulator enclosure</span>
-                    </li>
-                    <li class="flex items-start">
-                        <svg class="flex-shrink-0 w-5 h-5 text-green-600 mt-0.5" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
-                        <span class="ml-3 text-gray-700">Pro-grade launch monitor</span>
-                    </li>
-                    <li class="flex items-start">
-                        <svg class="flex-shrink-0 w-5 h-5 text-green-600 mt-0.5" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
-                        <span class="ml-3 text-gray-700">On-site technician</span>
-                    </li>
-                    <li class="flex items-start">
-                        <svg class="flex-shrink-0 w-5 h-5 text-green-600 mt-0.5" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
-                        <span class="ml-3 text-gray-700">Right &amp; left-handed clubs available</span>
-                    </li>
-                </ul>
-                <button class="mt-auto block w-full rounded-md bg-green-700 px-6 py-3 font-semibold text-white hover:bg-green-800 text-center transition-colors duration-300" type="button">Book This</button>
-            </div>
-        </a>
-        <!-- Eagle (6-8 Hours) - Highlighted -->
-        <a class="pricing-card block p-8 bg-white rounded-xl shadow-lg border border-gray-200 ring-4 ring-green-500 transition-all duration-300" data-tier="Eagle (6-8 Hours)" href="#request" id="tier-6-8hr">
-            <div class="flex flex-col items-start h-full">
-                <div class="bg-yellow-500 text-gray-900 text-xs font-bold px-3 py-1 rounded-full uppercase">Best Value</div>
-                <h3 class="mt-4 text-2xl font-bold">Eagle</h3>
-                <p class="mt-1 text-gray-500 text-sm">Book 6 to 8 hours</p>
-                <div class="mt-4 flex items-baseline">
-                    <span class="text-4xl font-extrabold text-green-700">$200</span>
-                    <span class="ml-2 text-lg font-medium text-gray-500">/hr</span>
-                </div>
-                <ul class="mt-6 space-y-3 text-left w-full">
-                    <li class="flex items-start">
-                        <svg class="flex-shrink-0 w-5 h-5 text-green-600 mt-0.5" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
-                        <span class="ml-3 text-gray-700">All features of Birdie tier</span>
-                    </li>
-                     <li class="flex items-start">
-                        <svg class="flex-shrink-0 w-5 h-5 text-green-600 mt-0.5" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
-                        <span class="ml-3 text-gray-700">TV Display for Spectators</span>
-                    </li>
-                </ul>
-                <button class="mt-auto block w-full rounded-md bg-green-700 px-6 py-3 font-semibold text-white hover:bg-green-800 text-center transition-colors duration-300" type="button">Book This</button>
-            </div>
-        </a>
-        <!-- Ace (10+ Hours) -->
-        <a class="pricing-card block p-8 bg-white rounded-xl shadow-lg border border-gray-200 hover:ring-2 hover:ring-green-500 transition-all duration-300" data-tier="Ace (10+ Hours)" href="#request" id="tier-10hr-plus">
-            <div class="flex flex-col items-start h-full">
-                <div class="bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Maximum Time</div>
-                <h3 class="mt-4 text-2xl font-bold">Ace</h3>
-                <p class="mt-1 text-gray-500 text-sm">Book 10+ hours</p>
-                <div class="mt-4 flex items-baseline">
-                    <span class="text-4xl font-extrabold text-green-700">$190</span>
-                    <span class="ml-2 text-lg font-medium text-gray-500">/hr</span>
-                </div>
-                <ul class="mt-6 space-y-3 text-left w-full">
-                    <li class="flex items-start">
-                        <svg class="flex-shrink-0 w-5 h-5 text-green-600 mt-0.5" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
-                        <span class="ml-3 text-gray-700">All features of Eagle tier</span>
-                    </li>
-                    <li class="flex items-start">
-                        <svg class="flex-shrink-0 w-5 h-5 text-green-600 mt-0.5" fill="currentColor" viewbox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"></path></svg>
-                        <span class="ml-3 text-gray-700">Custom balloon Arch for your Event</span>
-                    </li>
-                </ul>
-                <button class="mt-auto block w-full rounded-md bg-green-700 px-6 py-3 font-semibold text-white hover:bg-green-800 text-center transition-colors duration-300" type="button">Book This</button>
-            </div>
-        </a>
-    </div>
-    <p class="text-xs text-gray-500 mt-6 text-center">Travel fee may apply outside primary service area.</p>
+<section class="policy" id="request" aria-labelledby="request-title">
+  <div id="request-content">
+    <h2 id="request-title" tabindex="-1">Request your date</h2>
+    <p>Expect a reply within 24 hours. Sending a request does not reserve a date or take payment. For help with this form or an accommodation, email <a href="mailto:bookings@backyardpar.com">bookings@backyardpar.com</a>.</p>
+    <p>All fields are required except event details. We use Formspree to process your request. See our <a href="./privacy-policy.html" target="_blank" rel="noopener">Privacy Policy (opens in a new tab)</a>. Booking does not sign you up for marketing.</p>
+    <form id="booking-form" method="post" action="https://formspree.io/f/mgvzqpar">
+      <p id="selection" role="status"></p>
+      <div class="fields">
+        <div><label for="hours">Package and hours</label>
+          <select id="hours" name="hours" required><option value="">Choose a package</option>
+          <option value="Birdie (4+ Hours)">Birdie (4 hours minimum)</option>
+<option value="Eagle (6-8 Hours)">Eagle (6 to 8 hours)</option>
+<option value="Ace (10+ Hours)">Ace (10 hours or more)</option>
+</select></div>
+        <div><label for="event-date">Event date</label><input id="event-date" name="event_date" type="date" required></div>
+        <div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required></div>
+        <div><label for="city">Event city</label><input id="city" name="city" required></div>
+        <div><label for="email">Email</label><input id="email" name="email" autocomplete="email" type="email" required></div>
+        <div><label for="phone">Phone</label><input id="phone" name="phone" autocomplete="tel" type="tel" required></div>
+      </div>
+      <div><label for="details">Event details (optional)</label>
+        <p id="notes">You can include your preferred start time or the number of hours. Leave out payment details, access codes and children’s personal information.</p>
+        <textarea id="details" name="details" rows="4" aria-describedby="notes"></textarea>
+      </div>
+      <section class="policies">
+        <h3>Booking and cancellation</h3>
+        <p>A 50% deposit confirms the event. The balance is due on the event day. We need a flat outdoor area at least 16 feet wide, 20 feet deep and 11 feet high, clearance for entry and exit and power within 75 feet. Setup takes 60–90 minutes.</p>
+        <p>Customer cancellations are measured from the scheduled start.</p>
+        <ul class="refunds">
+  <li><strong>At least seven days before the event</strong> — We refund all payments, including the deposit, less any processing fee disclosed before payment.</li>
+  <li><strong>More than 48 hours but less than seven days before the event</strong> — We keep the 50% deposit and refund any amount paid above it.</li>
+  <li><strong>48 hours or less before the event</strong> — Payments are nonrefundable.</li>
+</ul>
+        <p>If unsafe weather prevents setup, we’ll reschedule at no cost. If we can’t reschedule, we’ll refund all payments, including the deposit.</p>
+        <p>See the <a href="./terms-of-service.html#refunds" target="_blank" rel="noopener">full cancellation and no-show policy (opens in a new tab)</a>.</p>
+      </section>
+      <div><label class="agree" for="policies"><input id="policies" type="checkbox" required name="agree_policies" value="yes"><span>I agree to the booking and cancellation policies above.</span></label></div>
+      <div><p id="legal-links">Review the <a href="./terms-of-service.html" target="_blank" rel="noopener">Terms of Service</a> and <a href="./privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a>. Both open in a new tab.</p>
+      <label class="agree" for="consent"><input id="consent" type="checkbox" name="agree_terms" required value="yes"><span>I agree to the Terms of Service and acknowledge the Privacy Policy.</span></label></div>
+      <input name="_gotcha" hidden autocomplete="off" type="text" tabindex="-1">
+      <button type="submit" class="book" id="submit-button">Submit request</button>
+      <p id="sending" role="status"></p>
+      <div id="send-error" role="alert" tabindex="-1" hidden>We couldn’t confirm delivery. Your entries are still here. Check your connection and try again, or email <a href="mailto:bookings@backyardpar.com">bookings@backyardpar.com</a> to check the request.</div>
+    </form>
+  </div>
+  <div hidden id="success-message" tabindex="-1" role="region" aria-labelledby="received">
+    <h2 id="received">Request received</h2>
+    <p>Thank you. We’ll respond within 24 hours about availability. A 50% deposit is required to reserve the date.</p>
+  </div>
 </section>
-<!-- Request Form -->
-<section class="bg-gray-100 border-t" id="request">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <!-- The form content will be replaced by the success message after submission -->
-        <div id="request-content">
-            <div class="bg-white p-6 sm:p-8 rounded-xl shadow-lg">
-                <h2 class="text-3xl font-extrabold text-gray-900">Request Your Date</h2>
-                <p class="text-gray-600 mt-2">We’ll get back to you within 24 hours to confirm availability.</p>
-                <form action="https://formspree.io/f/mgvzqpar" class="mt-8 grid grid-cols-1 gap-6" id="booking-form" method="POST">
-                    <input id="selected-tier-input" name="selected_tier" type="hidden" value="3 Hours"/>
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div>
-                            <label class="block text-sm font-medium text-gray-700" for="name">Full Name</label>
-                            <input class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-green-700 focus:ring-green-700" id="name" name="name" required="" type="text" placeholder="John Doe"/>
-                        </div>
-                        <div>
-                            <label class="block text-sm font-medium text-gray-700" for="email">Email</label>
-                            <input class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-green-700 focus:ring-green-700" id="email" name="email" required="" type="email" placeholder="you@example.com"/>
-                        </div>
-                    </div>
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div>
-                            <label class="block text-sm font-medium text-gray-700" for="phone">Phone</label>
-                            <input class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-green-700 focus:ring-green-700" id="phone" name="phone" required="" type="tel" placeholder="(555) 555-5555"/>
-                        </div>
-                        <div>
-                            <label class="block text-sm font-medium text-gray-700" for="event-date">Event Date</label>
-                            <input class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-green-700 focus:ring-green-700" id="event-date" name="event_date" required="" type="date"/>
-                        </div>
-                    </div>
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div>
-                            <label class="block text-sm font-medium text-gray-700" for="city">Event City</label>
-                            <input class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-green-700 focus:ring-green-700" id="city" name="city" required="" type="text" placeholder="Los Angeles"/>
-                        </div>
-                        <div>
-                            <label class="block text-sm font-medium text-gray-700" for="hours">Hours</label>
-                            <!-- Dropdown now automatically reflects the user's selection from the pricing cards -->
-                            <select class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-green-700 focus:ring-green-700" id="hours" name="hours" required="">
-                                <option value="Birdie (4+ Hours)">Birdie (4+ Hours)</option>
-                                <option value="Eagle (6-8 Hours)">Eagle (6-8 Hours)</option>
-                                <option value="Ace (10+ Hours)">Ace (10+ Hours)</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700" for="details">Event Details</label>
-                        <textarea class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-green-700 focus:ring-green-700" id="details" name="details" rows="4" placeholder="Tell us about your event..."></textarea>
-                    </div>
-                    <!-- Policies card (existing) -->
-                    <div class="p-4 rounded-md bg-gray-50 border border-gray-200 text-gray-700 text-sm">
-                        <h3 class="font-semibold text-gray-900 mb-2">Policies</h3>
-                        <ul class="space-y-1">
-                            <li>• Deposit is non-refundable; see our cancellation policy for details.</li>
-                            <li>• Outdoor setup; flat area; power within 75ft.</li>
-                            <li>• Travel fee may apply outside our core SoCal service area.</li>
-                        </ul>
-                        <label class="mt-3 flex items-start gap-3 text-sm">
-                            <input class="mt-1" required="" type="checkbox"/>
-                            <span>I agree to the policies above.</span>
-                        </label>
-                    </div>
-                    <!-- Explicit Terms/Privacy consent -->
-                    <label class="mt-3 flex items-start gap-3 text-sm">
-                        <input class="mt-1" name="agree_terms" required="" type="checkbox"/>
-                        <span>
-                            I agree to the
-                            <a class="underline" href="/terms-of-service.html" rel="noopener" target="_blank">Terms of Service</a>
-                            and
-                            <a class="underline" href="/privacy-policy.html" rel="noopener" target="_blank">Privacy Policy</a>.
-                        </span>
-                    </label>
-                    <!-- Honeypot -->
-                    <input autocomplete="off" class="hidden" name="_gotcha" tabindex="-1" type="text">
-                    <button class="inline-flex items-center justify-center rounded-md bg-green-700 px-6 py-3 font-semibold text-white hover:bg-green-800 transition" id="submit-button" type="submit">
-                        Submit Request
-                    </button>
-                    </input>
-                </form>
-            </div>
-        </div>
-        <!-- Success message (existing) -->
-        <div class="hidden text-center py-10 rounded-lg bg-green-50/50 border border-green-200 text-green-800" id="success-message">
-            <div class="flex flex-col items-center">
-                <svg class="w-12 h-12 text-green-600 mb-4" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-                <h3 class="text-2xl font-bold text-gray-900">Thank you for your request!</h3>
-                <p class="text-gray-600 mt-2">We have received your booking request and will get back to you shortly to confirm your date and time.</p>
-            </div>
-        </div>
+  </main>
+  <footer>
+    <div class="foot">
+      <section id="help" tabindex="-1">
+        <h2>Booking and accessibility help</h2>
+        <p>To request a date, ask about accommodations or report an issue, email <a href="mailto:bookings@backyardpar.com">bookings@backyardpar.com</a>.</p>
+        <p>Los Angeles, Orange County, Inland Empire and Ventura</p>
+      </section>
+      <nav aria-label="Footer">
+        <h2>Backyard Par</h2>
+        <a href="./how-it-works.html">How it Works</a>
+        <a href="./gallery.html">Gallery</a>
+        <a href="./about.html">About</a>
+        <a href="./terms-of-service.html">Terms of Service</a>
+        <a href="./privacy-policy.html">Privacy Policy</a>
+      </nav>
+      <section>
+        <h2>Follow us</h2>
+        <a href="https://www.tiktok.com/@backyardpar">TikTok</a>
+        <a href="https://www.instagram.com/backyardpar">Instagram</a>
+      </section>
     </div>
-</section>
-<!-- Footer -->
-<footer class="bg-gray-900 text-gray-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid md:grid-cols-3 gap-8">
-        <div>
-            <h4 class="text-white font-semibold">Backyard Par</h4>
-            <p class="text-sm mt-2">Los Angeles, CA • <a class="underline" href="mailto:bookings@backyardpar.com">bookings@backyardpar.com</a></p>
-            <p class="text-sm">Service area: LA, OC, IE, Ventura</p>
-        </div>
-        <div>
-            <h5 class="text-white font-semibold">Links</h5>
-            <ul class="mt-2 space-y-1 text-sm">
-                <li><a class="hover:text-white transition" href="/how-it-works.html">How it Works</a></li>
-                <li><a class="hover:text-white transition" href="/gallery.html">Gallery</a></li>
-                <li><a class="hover:text-white transition" href="/about.html">About</a></li>
-                <li><a class="hover:text-white transition" href="/terms-of-service.html">Terms of Service</a></li>
-                <li><a class="hover:text-white transition" href="/privacy-policy.html">Privacy Policy</a></li>
-            </ul>
-        </div>
-        <div>
-            <h5 class="text-white font-semibold">Follow</h5>
-            <div class="mt-2 flex items-center gap-3">
-                <a aria-label="TikTok" class="p-2 rounded-md bg-white/10 hover:bg-white/20 transition" href="https://www.tiktok.com/@backyardpar" target="_blank">
-                    <svg class="w-4 h-4 fill-current text-white" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M448,209.9a210,210,0,0,1-122.8-39.2V344.3A167.7,167.7,0,1,1,157.6,179.1v64.5a103.2,103.2,0,1,0,72.8,98.6V0h64.8a145.8,145.8,0,0,0,1.7,22.3A146.1,146.1,0,0,0,363,132.3a146.3,146.3,0,0,0,85,27.6Z"></path></svg>
-                </a>
-                <a aria-label="Instagram" class="p-2 rounded-md bg-white/10 hover:bg-white/20 transition" href="https://www.instagram.com/backyardpar" target="_blank">
-                    <svg class="w-4 h-4 fill-current text-white" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M224,202a54,54,0,1,0,54,54A54,54,0,0,0,224,202Zm124.7-41a54,54,0,0,0-30.7-30.7C298.1,122,224,122,224,122s-74.1,0-94,8.3A54,54,0,0,0,99.3,161C91,181,91,255,91,255s0,74.1,8.3,94a54,54,0,0,0,30.7,30.7c19.9,8.3,94,8.3,94,8.3s74.1,0,94-8.3a54,54,0,0,0,30.7-30.7c8.3-19.9,8.3-94,8.3-94S356.9,181,348.7,161ZM224,338a83,83,0,1,1,83-83A83,83,0,0,1,224,338Zm85-148a19,19,0,1,1,19-19A19,19,0,0,1,309,190Z"></path></svg>
-                </a>
-            </div>
-        </div>
-    </div>
-    <div class="border-t border-white/10 py-4 text-center text-xs text-gray-400">© 2025 Backyard Par • All Rights Reserved</div>
-</footer>
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-        const pricingCards = document.querySelectorAll('.pricing-card');
-        const selectedTierInput = document.getElementById('selected-tier-input');
-        const hoursSelect = document.getElementById('hours');
-
-        // Function to handle card selection
-        function handleCardSelection(card) {
-            // Remove highlight from all cards
-            pricingCards.forEach(c => c.classList.remove('ring-4', 'ring-green-500'));
-            // Add highlight to the clicked card
-            card.classList.add('ring-4', 'ring-green-500');
-
-            // Get the value from the data attribute and set the hidden input
-            const selectedTier = card.getAttribute('data-tier');
-            selectedTierInput.value = selectedTier;
-            
-            // Also update the visible select dropdown for consistency
-            hoursSelect.value = selectedTier;
-        }
-
-        // Set initial selection on page load
-        const initialSelectedCard = document.querySelector('[data-tier="Par (6-8 Hours)"]');
-        if (initialSelectedCard) {
-            handleCardSelection(initialSelectedCard);
-        }
-
-        // Add click event listener to each card
-        pricingCards.forEach(card => {
-            card.addEventListener('click', (e) => {
-                // The anchor tag's default behavior will handle the scroll to the #request section.
-                // We no longer need to prevent the default action and manually scroll.
-                // e.preventDefault(); 
-                
-                handleCardSelection(card);
-
-                // This line performs the smooth scroll to the form section.
-                document.getElementById('request').scrollIntoView({ behavior: 'smooth' });
-            });
-        });
-
-        // --- NEW JAVASCRIPT FOR FORM SUBMISSION ---
-        // Get the parent div that contains the form and the heading/subheading
-        const requestContent = document.getElementById('request-content');
-        const bookingForm = document.getElementById('booking-form');
-        const successMessage = document.getElementById('success-message');
-        const submitButton = document.getElementById('submit-button');
-
-        bookingForm.addEventListener('submit', async function (e) {
-            // Prevent the default form submission which causes a page redirect.
-            e.preventDefault();
-
-            // Store original button text and disable the button to prevent double clicks.
-            const originalButtonText = submitButton.textContent;
-            submitButton.textContent = 'Submitting...';
-            submitButton.disabled = true;
-
-            // Get the URL from the form's action attribute.
-            const formAction = bookingForm.action;
-            // Get the form data.
-            const formData = new FormData(bookingForm);
-
-            try {
-                // Send the form data using the Fetch API.
-                const response = await fetch(formAction, {
-                    method: 'POST',
-                    body: formData,
-                    headers: {
-                        // Formspree requires 'Accept: application/json' for successful AJAX submissions.
-                        'Accept': 'application/json'
-                    }
-                });
-
-                if (response.ok) {
-                    // If the submission was successful, hide the form content and show the success message.
-                    requestContent.classList.add('hidden');
-                    successMessage.classList.remove('hidden');
-                } else {
-                    // If there was an error with the response, display a generic message.
-                    console.error('Form submission failed:', response);
-                    
-                }
-            } catch (error) {
-                // Handle network errors.
-                console.error('Form submission failed:', error);
-                
-            } finally {
-                // Always reset the button state, regardless of success or failure.
-                submitButton.textContent = originalButtonText;
-                submitButton.disabled = false;
-            }
-        });
-    });
-</script>
+    <p class="copyright">© 2026 Backyard Par</p>
+  </footer>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
